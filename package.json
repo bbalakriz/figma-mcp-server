@@ -7,6 +7,6 @@
     "start": "npx figma-developer-mcp"
   },
   "dependencies": {
-    "figma-developer-mcp": "^0.5.0"
+    "figma-developer-mcp": "^0.6.3"
   }
 }
